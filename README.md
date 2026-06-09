@@ -3,12 +3,12 @@
   <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React 19" />
   <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/MongoDB-Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/License-Educational-blue?style=for-the-badge" alt="License" />
+  <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="License" />
 </p>
 
 # 📚 Smart Student Productivity Assistant
 
-> **A full-stack, AI-enhanced productivity web application purpose-built for university students — helping them organize academic tasks, intelligently plan their day, maintain deep focus, manage weekly schedules, and visualize their progress through rich analytics.**
+> **A full-stack, AI-enhanced productivity web application built to solve a real problem — academic deadlines scattered across LMS platforms and WhatsApp groups. One dedicated workspace for students to manage tasks, intelligently plan their day, maintain deep focus, manage weekly schedules, and visualize their progress through rich analytics.**
 
 ---
 
@@ -462,15 +462,15 @@ The `getAnalytics()` function computes:
 
 ---
 
-## 👥 Team
+## 👤 Author
 
-Built as a university project for the **Software Engineering** course.
+Built by **Azan Mumtaz** — to solve a problem I personally face every semester as a student.
 
 ---
 
 ## 📄 License
 
-This project is developed for **educational purposes** as part of a university Software Engineering curriculum. It is not intended for commercial use.
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
