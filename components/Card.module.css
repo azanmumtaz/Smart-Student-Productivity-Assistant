@@ -1,0 +1,18 @@
+.card {
+  background-color: var(--surface-container-low);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  border: 1px solid var(--outline-variant);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  border-color: rgba(129, 140, 248, 0.2);
+}
+
+.glass {
+  background-color: rgba(26, 26, 46, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(61, 59, 80, 0.4);
+}
